@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-06 08:40 (KST)",
+  "updated_at": "2026-12-06 12:46 (KST)",
   "articles": [
+    {
+      "title": "디즈니플러스, 프랑스 리그1 중계권 연 4천억원 제시",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40YTVkQndkbk5jTEJPWjltUVAybmc0b0ZXcEJKTzlkLVR4MVpPOGd4MDFsbjRBNFltbHlHZkUzazJiVXpSbzhZQndUeFo0YUczY2VGamlsSGVKTGN6bzFDN2pha2hpaGl0SDZGV1hn?oc=5",
+      "source": "국제뉴스",
+      "summary": "디즈니플러스, 프랑스 리그1 중계권 연 4천억원 제시  국제뉴스",
+      "category": "스포츠 중계권",
+      "date": "2026-12-06"
+    },
     {
       "title": "[안방 OTT, 주말n명화] 사랑은 불편하고 생존은 치열하다…12월 첫 주말 영화 5선",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90ek1xaDROOHFydFJtV0toTENjOGsyYzJkdWU3M3UtUW9HaEN2c09ZQlpaM3k5Ym5WdWxXRE13R1k3SjdNMGUtOXQyMmtGaE9QeGlBOWRRalQ2a3dmMFZYdkNpbjE2ZjU4X0E?oc=5",
       "source": "월요신문",
       "summary": "[안방 OTT, 주말n명화] 사랑은 불편하고 생존은 치열하다…12월 첫 주말 영화 5선  월요신문",
       "category": "스포츠 OTT",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "여성 스포츠 베팅 플랫폼 ‘라이벌’ 출시",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zZUhrZWY2REpWSW1KSGd1Njh3OUszVFA3Xy1BeWN4T1ZFSXI4dEFtUkYyblgxdEluTHZKbXZLQTU0d3RlczN2N25BbmZrbERzZGM2dDMzcw?oc=5",
+      "source": "스타트업레시피",
+      "summary": "여성 스포츠 베팅 플랫폼 ‘라이벌’ 출시  스타트업레시피",
+      "category": "스포츠 스타트업",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "골프 FA시장도 물밑 전쟁… 분위기는 ‘선택과 집중’",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rbDdJSF90N0tGcUFzMWF1YU9zZW15MDJUYTRrQnQ3WWI5YmpMck4wcWVWLVRKc3lzQUhZelRCM1RPTjhNam1zM08zcFRUdW93NlM4bXhJNVlWR2RPakdCNldxYzM?oc=5",
+      "source": "매일일보",
+      "summary": "골프 FA시장도 물밑 전쟁… 분위기는 ‘선택과 집중’  매일일보",
+      "category": "스포츠 스타트업",
       "date": "2026-12-06"
     },
     {
@@ -18,18 +42,18 @@
       "date": "2026-12-06"
     },
     {
-      "title": "셀트리온, 서정진의 동반성장 전략…바이오 스타트업서 새 성장동력 찾는다",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMzJfSkhJaGg2NzNpUDJhSllWTFJwWnBuTGltdjlmV3lPQV9NWko5anNVYUgtWXRscm5ILUpmaWNidEZpTTZuRHp3bmxaeWQxLWxLZlA5RDFKZHR6Y0JCOExBS2o3TTMwLWhHUk1TemhpenlOMTNLY0J0WVZRRms0dFNSaGpvcUU?oc=5",
-      "source": "글로벌이코노믹",
-      "summary": "셀트리온, 서정진의 동반성장 전략…바이오 스타트업서 새 성장동력 찾는다  글로벌이코노믹",
-      "category": "스포츠 스타트업",
-      "date": "2026-12-06"
-    },
-    {
       "title": "축구도 AI는 피할 수 없다",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaE83UkJhRHl4bnFoN0hzdkRSd1lUYzRJR05aeUlzTk9fVGFRaVBhaVVPeTB5R2NDUlJCcnJMdmx5MTRiYjFmRWhOSzVQUndhUk5oTnVEYUY3OWFlSVZMNmJoSDZJT1hWUjNv?oc=5",
       "source": "주간조선",
       "summary": "축구도 AI는 피할 수 없다  주간조선",
+      "category": "스포츠 데이터",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "AI로 다듬은 내 리뷰…데이터 분석의 새로운 변수로 [쿠키 초점]",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WcG91emdlQS1vSTQ2d3Ryay16QWxzTTczN0tXLXpqNk9RUkVraHpIYXotaXJ3elZtVnJlUEVXbVlEMWJOMzBzdUZYZHhMb2R5TklMMUt6cGczVWdRankxOU9taw?oc=5",
+      "source": "쿠키뉴스",
+      "summary": "AI로 다듬은 내 리뷰…데이터 분석의 새로운 변수로 [쿠키 초점]  쿠키뉴스",
       "category": "스포츠 데이터",
       "date": "2026-12-06"
     },
@@ -46,15 +70,7 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzbXduX28ySF9yU3JDUGNBRlAwUFV1NGNBZEY0Ni00QVZJZmFjc1NmX3o3Umlhb0tiYTl4d1dKVVZSSGh2bmhvMXl0R1k5X1pMdFZXSUJaS0pkOW9kczNxMzluTzFHQ1dkcko3ZTd4X3MxZw?oc=5",
       "source": "스포츠동아",
       "summary": "인천경제청, K-바이오랩허브 앞세워 글로벌 바이오 ‘혁신거점’ 구축  스포츠동아",
-      "category": "스포츠 스타트업",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "AI로 다듬은 내 리뷰…데이터 분석의 새로운 변수로 [쿠키 초점]",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WcG91emdlQS1vSTQ2d3Ryay16QWxzTTczN0tXLXpqNk9RUkVraHpIYXotaXJ3elZtVnJlUEVXbVlEMWJOMzBzdUZYZHhMb2R5TklMMUt6cGczVWdRankxOU9taw?oc=5",
-      "source": "쿠키뉴스",
-      "summary": "AI로 다듬은 내 리뷰…데이터 분석의 새로운 변수로 [쿠키 초점]  쿠키뉴스",
-      "category": "스포츠 데이터",
+      "category": "스포츠 기술",
       "date": "2026-12-05"
     },
     {
@@ -70,6 +86,22 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONHZhVjctUWU1VV9sZzVXaE81T3owWlFGOGhFV0hpRXhCOXhsU0lfQ0FGZVpteUtBMTNmclVUdHlGZHczQTBLM3NUVU1MM2J3Y2pEaHFsNm5Dc1ZISmd2RlpoR2lLa28?oc=5",
       "source": "연합뉴스TV",
       "summary": "TV 안 보니 아카데미상 중계권료 44% 급감…중계권은 유튜브로  연합뉴스TV",
+      "category": "스포츠 중계권",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "오스카 중계권료 44% 급감…유튜브, ABC보다 6600만달러 덜 낸다",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY09JNUF1RHhvUDZPcWJIRmI0QjdiYlpkYndxaGZqYXpnNVA1VkphXzZDcjRNejkySjhVTVBTXzlUOE9DQ21PTFdXOW1JaU11RGJVZURnMFlTZTVJbG9UbXN1bGRnVDUyLURZSXB2N3BEeHdyUmtuMFN3UDlBaFA0UUlZWEJQdkNw?oc=5",
+      "source": "글로벌이코노믹",
+      "summary": "오스카 중계권료 44% 급감…유튜브, ABC보다 6600만달러 덜 낸다  글로벌이코노믹",
+      "category": "스포츠 중계권",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "주요 미디어 기업들이 FIFA 2030 월드컵 중계권 경쟁에 불참하는 이유",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGhjR0dZa1VNSEYzSTBDb3ZrdzJGVC1STkhiXzZ2cWpaRlVEQ05iOEd3SlIzNWp2MExyZ2lhZ0xNWlBMMHVFeFBLSkFXSVU3ZFkzM0t5c1hRMnk4MFBlTWNINmNCQURZTkw4OW55VnFEVkR4ampiMzkzOGNTSllZbThKR2kwU2l6TXU3OFR3VTVFQkZza3ZPZFlXMA?oc=5",
+      "source": "Mezha.net",
+      "summary": "주요 미디어 기업들이 FIFA 2030 월드컵 중계권 경쟁에 불참하는 이유  Mezha.net",
       "category": "스포츠 중계권",
       "date": "2026-12-04"
     },
@@ -114,10 +146,50 @@
       "date": "2026-12-04"
     },
     {
+      "title": "中, ‘과학기술 통한 상업 발전’ 주제 첫 정책 문서 발표",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVXBQa0wtbjNubjdxdGR0dXd6Nzg5NlJkMTZZRE45b1ZCVDhTTzFUcHptNmNEUWFCUklxLXlnTEk4WTJXa2tpQnczbEh0dGI1bjlxT2VZX01FSFllTlVvSjNHR0c1ZXdDSFE?oc=5",
+      "source": "인민망 한국어판",
+      "summary": "中, ‘과학기술 통한 상업 발전’ 주제 첫 정책 문서 발표  인민망 한국어판",
+      "category": "스포츠 기술",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "과학기술정보통신부, 인공지능･첨단과학기술 본격 투자로 '대체불가 대한민국' 시동",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdWxTbS03TTZhVVE5QVZWUXh2eVNCcDlWOWp4bjlJTlNPdjhwS3Y4aThfajJrSUp1ZmN2RXlZYTZtbEtCSWpPRFRmeC1JR2lGTFUta294eHlrMmVPMUJoRUdnUXlENjg?oc=5",
+      "source": "코리아방송",
+      "summary": "과학기술정보통신부, 인공지능･첨단과학기술 본격 투자로 '대체불가 대한민국' 시동  코리아방송",
+      "category": "스포츠 기술",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "기보, ‘2026 한국감사인대회’ 기관·개인 부문 동반 수상",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81dUVWZXcwck1qdDNZOGdETnZHMkk3endvVjJjWEU1YVVNNW1ZWkRfbTUzVGVta1ZudHoyYi0zLVh1alR4R1Y0U3pZeFBrRDNGZEphSU5sMUJsOVZ2?oc=5",
+      "source": "부산경제",
+      "summary": "기보, ‘2026 한국감사인대회’ 기관·개인 부문 동반 수상  부산경제",
+      "category": "스포츠 기술",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "CIIE 참가 한국 중소기업 62%가 K-뷰티…혁신 기술로 중국 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50Mi16RnZBUjVlQmRyTkpIRG40dmFGVXctYmlHeEZqX1JrTy0zQzE4MV8xcFZuWjlVbWNseUhKSkowbFdheHE4bng0UVhSdDVPSUJrVDNXQWROWnljaXZ4M1BaUXMxWnhrM2dpdWMydzItUdIBckFVX3lxTE50Mi16RnZBUjVlQmRyTkpIRG40dmFGVXctYmlHeEZqX1JrTy0zQzE4MV8xcFZuWjlVbWNseUhKSkowbFdheHE4bng0UVhSdDVPSUJrVDNXQWROWnljaXZ4M1BaUXMxWnhrM2dpdWMydzItUQ?oc=5",
+      "source": "뉴스아이이에스",
+      "summary": "CIIE 참가 한국 중소기업 62%가 K-뷰티…혁신 기술로 중국 시장 공략  뉴스아이이에스",
+      "category": "스포츠 기술",
+      "date": "2026-12-04"
+    },
+    {
       "title": "KBO 윈터미팅 마무리…AI·데이터 육성 전문가 강연",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fUG9tLUVna0NTc21HekstLWhrRldGUHZaWmJ2d00yOWotY3VKajFSREZ1RlkwZ19SU2lJZlZkRm5aZmIwUFphWjZYOU9EYkl4YmFkVDFfSQ?oc=5",
       "source": "뉴스1",
       "summary": "KBO 윈터미팅 마무리…AI·데이터 육성 전문가 강연  뉴스1",
+      "category": "스포츠 데이터",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "미국 NCAA부터 KBL까지 경험한 김태경 코치, 에픽스포츠와 새 출발",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yYzU4cVh3YzE0XzFUS2FQMWdCSTdBTlZwOGJmQVFCTzRlc3lqOGlPOGltaDF4QmJDSG5PS213Y25UUjZySmZaTWtjWENIM25SM1FDMEtlZ293cHEzaFlKZXV2MkM4VXNZcl9vbnNSSnd5X0xuM0hv?oc=5",
+      "source": "점프볼",
+      "summary": "미국 NCAA부터 KBL까지 경험한 김태경 코치, 에픽스포츠와 새 출발  점프볼",
       "category": "스포츠 데이터",
       "date": "2026-12-04"
     },
@@ -130,12 +202,20 @@
       "date": "2026-12-04"
     },
     {
-      "title": "미국 NCAA부터 KBL까지 경험한 김태경 코치, 에픽스포츠와 새 출발",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yYzU4cVh3YzE0XzFUS2FQMWdCSTdBTlZwOGJmQVFCTzRlc3lqOGlPOGltaDF4QmJDSG5PS213Y25UUjZySmZaTWtjWENIM25SM1FDMEtlZ293cHEzaFlKZXV2MkM4VXNZcl9vbnNSSnd5X0xuM0hv?oc=5",
-      "source": "점프볼",
-      "summary": "미국 NCAA부터 KBL까지 경험한 김태경 코치, 에픽스포츠와 새 출발  점프볼",
-      "category": "스포츠 데이터",
+      "title": "[Pocus 서울 전시 해설] 서서울미술관 《셰자드 다우드: 미래의 기억》… 회화·VR·AI로 여는 첫 뉴미디어 국제전",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vZVY4WGlYN0hyX2JNSXlLb2IwdTRCRVBnR0VNNjRwUzEzZkhINEloTTA3RUl6NFRoQUVmemhETkpxVUpnbEl2UlVaX0paSTdDeVdv?oc=5",
+      "source": "패트론타임스",
+      "summary": "[Pocus 서울 전시 해설] 서서울미술관 《셰자드 다우드: 미래의 기억》… 회화·VR·AI로 여는 첫 뉴미디어 국제전  패트론타임스",
+      "category": "스포츠 VR/AR",
       "date": "2026-12-04"
+    },
+    {
+      "title": "“포켓몬으로 축구 중계도 가능”…분데스리가의 AI 실험 [AWS 리인벤트 2026]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81bnNUYTUwOTZCWlQ4WHQwdnBIbG9oQVA4cWF3dzRjc3VMcWp3OEdSS2VvcUZmTDRXRGNZYVpIbVNyTThJVXMxMVh2OGNiY3pNWEHSAVNBVV95cUxOM2xLa1FaZDlsdm5Nd3AxcmF2TTQ5dkFmWkdsd0VUdmh0cDAxTE5aUHQxNnYzdFRFWjRrYXlhbmdDQXcxYU1NQ01JUHV2RmdtTnRkWQ?oc=5",
+      "source": "서울경제",
+      "summary": "“포켓몬으로 축구 중계도 가능”…분데스리가의 AI 실험 [AWS 리인벤트 2026]  서울경제",
+      "category": "스포츠 중계권",
+      "date": "2026-12-03"
     },
     {
       "title": "파사랩스, AI 스포츠 하이라이트 제작 솔루션 ‘라이브픽’ 현장 실증 완료",
@@ -162,10 +242,10 @@
       "date": "2026-12-03"
     },
     {
-      "title": "BNK부산은행, AI 글쓰기 학습 ‘마이자작’ 제휴 이벤트 실시",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMU1c2TURoX0VxdmR3cmJ2SGNsT2c1MjB3aEhFeHdnQUJaeXF6ZGtzVF9zMXVwZjFSTmYwQ0t2RFZqVVc0ZEtMMWY1YWxYVUZoUEpJZXFpd0ZEV3daTnc?oc=5",
-      "source": "부산경제",
-      "summary": "BNK부산은행, AI 글쓰기 학습 ‘마이자작’ 제휴 이벤트 실시  부산경제",
+      "title": "BNK경남은행, 경남 스타트업 해외 진출·투자 돕는다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xY1FtVWtWNERxcng0Ym5QYjMzRXAzSlBaS2hQeGs2REJZS2FROE9qNmh3dlFRcERoM0hvSmlhaFVSTk9XUXI1SGtuNVJXSVlyZFBoUTFvSUpiaFQ1T05FSWpVM0YzQWdWVy1SMGlB0gFzQVVfeXFMTTlYdjJRaVVJNDdLeERuV254N1BTTkNoc1Z6Zno5RVhySVo0bGVGWjhzdVo0S3RGem0wek1ER0xHOUlQcGNIbENGdjg5bU5scEtVaG9vUTlZeTBvTzRPdVhUUkpCZmxmV0NIOGVCbERTZDlCRQ?oc=5",
+      "source": "한국일보",
+      "summary": "BNK경남은행, 경남 스타트업 해외 진출·투자 돕는다  한국일보",
       "category": "스포츠 스타트업",
       "date": "2026-12-03"
     },
@@ -174,14 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aUUhobWdBYUc4SWs0ckZvYUNmTGdrN3NKb21xUDY1U0NzSWlwNXhXTHdCb1VzNEotMnIyQXctaWxRS2VzS2c?oc=5",
       "source": "beSUCCESS",
       "summary": "웨이브컴퍼니, 국제 콘퍼런스 ‘ICITS 2026’서 디지털 헬스 움직임 데이터 기술 발표  beSUCCESS",
-      "category": "스포츠 스타트업",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "충주 체육꿈나무들, 현역 선수들과 만나 생생한 스포츠 진로 체험",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRS0IzQnMzbF9ZNHFWckc3TXItdGFJMFRRWDUxTFpESll0QmFTOUF2S0JCYUZfVEpLaHBLX0VpdWRHQTVTU1BnTHlkcnNhTm1KYzc2UVZVTW9SN29aXzV5VkNxQVc5bm96RG11dEp30gFuQVVfeXFMUFFLQjNCczNsX1k0cVZyRzdNci10YUkwVFFYNTFMWkRKWXRCYVM5QXZLQkJhRl9USktocEtfRWl1ZEdBNVNTUGdMeWRyc2FObUpjNzZRVlVNb1I3b1pfNXlWQ3FBVzlub3pEbXV0Snc?oc=5",
-      "source": "중부매일",
-      "summary": "충주 체육꿈나무들, 현역 선수들과 만나 생생한 스포츠 진로 체험  중부매일",
       "category": "스포츠 기술",
       "date": "2026-12-03"
     },
@@ -194,18 +266,26 @@
       "date": "2026-12-03"
     },
     {
+      "title": "충주 체육꿈나무들, 현역 선수들과 만나 생생한 스포츠 진로 체험",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRS0IzQnMzbF9ZNHFWckc3TXItdGFJMFRRWDUxTFpESll0QmFTOUF2S0JCYUZfVEpLaHBLX0VpdWRHQTVTU1BnTHlkcnNhTm1KYzc2UVZVTW9SN29aXzV5VkNxQVc5bm96RG11dEp30gFuQVVfeXFMUFFLQjNCczNsX1k0cVZyRzdNci10YUkwVFFYNTFMWkRKWXRCYVM5QXZLQkJhRl9USktocEtfRWl1ZEdBNVNTUGdMeWRyc2FObUpjNzZRVlVNb1I3b1pfNXlWQ3FBVzlub3pEbXV0Snc?oc=5",
+      "source": "중부매일",
+      "summary": "충주 체육꿈나무들, 현역 선수들과 만나 생생한 스포츠 진로 체험  중부매일",
+      "category": "스포츠 기술",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "국제자동차연맹(FIA), 상하이서 연차총회·시상식 개최하고 2027년 전략 논의",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jenVhOGZPTk5LX090dDBRVmJBMWFLOXkwaFdjQjRXN0ZMMElLY2RGOVZWRjZpUndOTGhPV1BYcUdtRHloTFlLWi1iX1E1M3lOUGFsOGE5VjF3cW5XYXJiN0lDX0NQTEU1MkJhS0cyWQ?oc=5",
+      "source": "오토레이싱",
+      "summary": "국제자동차연맹(FIA), 상하이서 연차총회·시상식 개최하고 2027년 전략 논의  오토레이싱",
+      "category": "스포츠 기술",
+      "date": "2026-12-03"
+    },
+    {
       "title": "[경제풍향계]美 경영대학원의 핵심이 된 '스포츠 경영학 열풍'",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zRXk0OWhTNDhVMmFzbTNPTjE4RFNBUExvUTZ4dXF0VHp6ZzN2TjFRaWZJbUpnbEdKY3I3NHpQQmpuaE1NX1JRODJtSTRuY1pDcmZFUzRJeHJtMF9SamVneU5NZW8zbjZBcG1JNA?oc=5",
       "source": "https://www.climatepol.com/",
       "summary": "[경제풍향계]美 경영대학원의 핵심이 된 '스포츠 경영학 열풍'  https://www.climatepol.com/",
-      "category": "스포츠 데이터",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Genius Sports, TikTok GamePlan에 NFL 공식 데이터 제공",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uMzB2TXBNYzV5TnVMeFZjaHRaOWM3eXppTEJBaFNUall2T2pIV21PQXZxUEZ0MTU5WVFjQ2I2NDZ1RXBUZ3dmaWdmczlDS2U1NEFZdEZ6ZFowNHFWN2lRdmN4cVdmSUx5aXJtRDRkYWQ?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "Genius Sports, TikTok GamePlan에 NFL 공식 데이터 제공  Investing.com 한국어",
       "category": "스포츠 데이터",
       "date": "2026-12-03"
     },
@@ -226,6 +306,54 @@
       "date": "2026-12-03"
     },
     {
+      "title": "송석록 교수, 한·프랑스 e스포츠 협력 제안…“포용성과 지속가능성 높여야”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nb3ZWcnY4MEFSdHV6Z3ZIa3I0d1VfdGN2czNxc0ZLWnhKclRqOUdNY0tBMVA1N2t1QndXT0NBX2pNOVBnemtjLTBfOWhwWDhfU2ZzdTdGZGF0ellWYXhTcjJrTGprNEhtZGlCcGZn0gFyQVVfeXFMTkp3Y1NaeWlwQmdldlEycnFJQzVDTzdMUTZLeVcwSldRZ2UxT0UwQzVoM2YwcGVkc3JyUFNqYXBkRmJhUEZuOS0zUzYyMGRjZWJ0SEVoMGc4VGpEa0prN0hSbWZHV0puNjhuemc0VFFfeGhR?oc=5",
+      "source": "뉴스아이이에스",
+      "summary": "송석록 교수, 한·프랑스 e스포츠 협력 제안…“포용성과 지속가능성 높여야”  뉴스아이이에스",
+      "category": "스포츠 데이터",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "제빵·조향부터 드론·VR까지…구리 초·중학생 4600명 직업 체험",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aHM1VXV1SkJrNVc1WWgtZUE0TVBBTVVqNHh1WEpsak04bXVTby1sbzc1ZW5QNEZQNHRWVTFjdFd6OXNBUmdzcGdBYndNd2FtZjdTRmxTV0t4eEYwbFptTzcxZXZVckF5QVNqMlV3?oc=5",
+      "source": "아시아투데이",
+      "summary": "제빵·조향부터 드론·VR까지…구리 초·중학생 4600명 직업 체험  아시아투데이",
+      "category": "스포츠 VR/AR",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "구리시, ‘2026년 찾아가는 진로·직업 체험 캠프’ 성료",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FU0VMWGQwZDdaVUktdzdBeGtldHU2azYtdFhnV0tXSFVqUlFzeG1zQlNjY09mb2RtdEtWTzZJaHNWVGE2T2xuenplSU1WT3pTTG01ZFAzMXNaMWc3cnpHQ2I0a0dNNjA?oc=5",
+      "source": "경인신문",
+      "summary": "구리시, ‘2026년 찾아가는 진로·직업 체험 캠프’ 성료  경인신문",
+      "category": "스포츠 VR/AR",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "람동성은 2030년까지 최소 340만 명의 해외 관광객을 유치하는 것을 목표로 하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWtKZXlYMnFmUVhHQXNfbThXcUdJTHR5eWxma21pZWhoRnU4Q1lPcDlWb2xIWXJFMEhMWnVLaDE5UUpSbmZpZEVHcW5QdnJZdHo4TGUyNjN1WXRheTQ0WEVrZ20wS2pOMkJ6R3g3dkFBRHB4d0o0S21lMHNCX0lZbUczeVNSVHVNdjVXWU5yNlBQTnNPQ0xIZm9taC1lQmZNQVlN?oc=5",
+      "source": "Vietnam.vn",
+      "summary": "람동성은 2030년까지 최소 340만 명의 해외 관광객을 유치하는 것을 목표로 하고 있습니다.  Vietnam.vn",
+      "category": "스포츠 VR/AR",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "관중 수입만 2362억 프로야구…‘연 매출 1조 원’ 돌파 주목 [김대호의 야구생각]",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWVHdBSEN6ZWExOW82UW45cUF2REFGejJJc01Ma0pUSXlFX280X1c1U0ZUZnB0VnpfbHYyQzNLdWlHZDRCSC1PSVpTenlmZnJLYlpkN1A5VkXSAVNBVV95cUxQbllQdUdrSFE3MkRKTWRfMEpsYkxpUzRsLWZMVzlRQVpUZWlUZ3ZrcmJhVjk2SDFKMzFDSE5HMnIzNUpvMzJyWHJGaHV2aXN1dDRmYw?oc=5",
+      "source": "더팩트",
+      "summary": "관중 수입만 2362억 프로야구…‘연 매출 1조 원’ 돌파 주목 [김대호의 야구생각]  더팩트",
+      "category": "스포츠 중계권",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "“비행기 안에서 OTT 보고 스포츠 생중계까지”…진에어, 국내 LCC 최초 스타링크 무료 와이파이 도입",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mVGpuU0hSVGVpMTFsZFBWSWhXNFF2dWZHUFFaZkZ3QzJWM1JxV2VDNGc5WmNoYTZ3dnY5SmF2enhzbENPSklldnI1c1cxZGpnUHBCZXVoS2E2ZUpoNzBSWkZPOEFpV0xN0gFsQVVfeXFMTjNvMzFTZ1JCdVJfVjFQQzJHQ2YwSi1IZ3FqX0kyNHBra0haMjFjanhjbUpqU044VXNBNUtaUlB5dUU2NUV5Ym5wM201YWpkU1RWQm1hNzV6WDRIZFJ5R1B2b0ZoNzR1SFVmQWJ2?oc=5",
+      "source": "더게이트",
+      "summary": "“비행기 안에서 OTT 보고 스포츠 생중계까지”…진에어, 국내 LCC 최초 스타링크 무료 와이파이 도입  더게이트",
+      "category": "스포츠 OTT",
+      "date": "2026-12-02"
+    },
+    {
       "title": "‘굿파트너2’ 홍콩 1위",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWt6QVc3bUlqcVJwejU3RmZiVnlkUm1lajJDQnhQV2NjNEdQcXZmalRWcHF1eGVzdHptTTl1UkZBeGVSY3NEcnVUQ3VJRWJ2MmtPRW1qODBLQUl6c0JJZk51SVRkNmx3U1hBTXZjUC04dmdvSEZQVm5FYktaSEhLR1lqaFhOLTdlVjRyWU1yOFhQc2dVWG5YajdtWGhfUEp2S3dOdjQ1TlRwRU5raXNFVlJ30gFjQVVfeXFMUHJLQ0xGcEZUQU5Cenh2Nm9JTzJnUlNRVEZZbE05ekU0TkNQQ3JlUDBGeGR4T0w2MmduVUh3a08wNExhN3ZQSVRVQzRmWVNyNEFnN2pjSUtMMjdBdkZwcldNZWtB?oc=5",
       "source": "스포츠경향",
@@ -238,14 +366,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0LXZ0ckVvSTBnYURKWWY2c0EwcDRZWUhRNEl6WFU4aGJrb2pIZ3lZTmpWZy1ZNE9SdC1zWnl6YzdaeWQ5WnFkQzI2QXpPRERtSHdGUFJCaWhKQQ?oc=5",
       "source": "파이낸셜뉴스",
       "summary": "비행 중 OTT 무료로…진에어, 국내 LCC 최초 스타링크 도입  파이낸셜뉴스",
-      "category": "스포츠 OTT",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "진에어, 2일부터 스타링크 서비스 일부 시작",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80N2Q5di1fd08yd2VxdW5QWXBxeWtoNlBucG5ydnRLUTlKRm1HT2VWblBnRlpVano1ZVpieHlidXN5Q29EQlc5czFRNl9pdmY1TEhmYllDY2VhTVhIeWs5c1JpZFQtMjVHR3R3V3Via2dKN2NJ?oc=5",
-      "source": "부산일보",
-      "summary": "진에어, 2일부터 스타링크 서비스 일부 시작  부산일보",
       "category": "스포츠 OTT",
       "date": "2026-12-02"
     },
@@ -274,18 +394,10 @@
       "date": "2026-12-02"
     },
     {
-      "title": "경기도, 기업지원 방식 바꾼다…투자자·바이어 연결하는 ‘G-biz 파트너스’ 출범",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2bVN2eXpOVlRBLXlrOFVPanRLbDBpcE81eEJwM204ZDRPc2VNMFV2S0V3ZXdwcEhxQ3lIOGVoRnJrYUFTYl9ocDRYMExDZDg1bUFsTURfR0FHREl1VWFjeV9fMmQwZFVna2ZuTE1Id9IBckFVX3lxTFBlRmNId3FDQ2tOVUZtUDBZNVlpdzZuYUs4dUgyU1R6VFNvMHlyZ043ZUgyX0lHS3ctUkdtUEVmUGMwZm8tMGJqa05oM3Y3SXVHSm1oM0x6cEFEdGJoeWo5U0UxV1RyNWxNYWkwNVlvYUlqQQ?oc=5",
-      "source": "뉴스아이이에스",
-      "summary": "경기도, 기업지원 방식 바꾼다…투자자·바이어 연결하는 ‘G-biz 파트너스’ 출범  뉴스아이이에스",
-      "category": "스포츠 스타트업",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Busan Startups Seek 19.3 Billion Won at Seoul Demo Day",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzctU3pMQTlLR1Exc0FnRHZLVnVTMzJzNTdlUWdFS3ZxV2Z0N3FOVS1Dc3dldzh3LTVKN1RZdkVZeWx6RzdURjNUTHR0VXFsVUhpcTdnajhCT1g2ZlNrN2VWWF9uMDREM010Nlpjb3ktY3ViQWRJR2VSVHo4a3FleEh0OU9LdnNQNFFHd2lqcmZ2aWxCWU45S1dtOA?oc=5",
-      "source": "Seoul Economic Daily",
-      "summary": "Busan Startups Seek 19.3 Billion Won at Seoul Demo Day  Seoul Economic Daily",
+      "title": "키움증권, 모험자본 공급 확대…‘Npay 스타트업’ 통해 딥테크 펀드 10억원 출자",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzlDTVF1Xy1KMVRTOGd2T01DSzFKc1doc0E0Mlg5N1FqUDFwRzJsSlhrak85S2FPN0NleW1vSzZ5eFlGNnFFS3Jpbm9YZkllZHlnbTFROHdpR3d2UE0wRUtHR0t1cEZxV0x0SmhfaDc1aXV0WWJKWGRHMHhLQXpWSEZid3AzZndr?oc=5",
+      "source": "글로벌이코노믹",
+      "summary": "키움증권, 모험자본 공급 확대…‘Npay 스타트업’ 통해 딥테크 펀드 10억원 출자  글로벌이코노믹",
       "category": "스포츠 스타트업",
       "date": "2026-12-02"
     },
@@ -314,18 +426,18 @@
       "date": "2026-12-02"
     },
     {
+      "title": "공장·도로·경기장 파고든 AI ··· 리인벤트서 펼쳐진 산업 혁신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSXduWEIzeFdWVkU2ZUFSRVlkR2VzUHpqSXJxOGctNU5KTEdvTEU4a2ZVcDd1Y0NxTUo1XzV1MExDUmZyLVNMYlYxNU1JZkpIOEgyOTM4bVF3T05Ga29EcUFoRk40R25QUVFMVA?oc=5",
+      "source": "데이터넷",
+      "summary": "공장·도로·경기장 파고든 AI ··· 리인벤트서 펼쳐진 산업 혁신  데이터넷",
+      "category": "스포츠 기술",
+      "date": "2026-12-02"
+    },
+    {
       "title": "데이터저널리즘 어워드, SBS·경향·오마이뉴스 등 7편 선정",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TLUdsaElTZy0zT0JhMWdOOThBOGRaVVljNm1seUFxdXB2S1FFaDRrRUhwUEx2Ui1HcXVrT0tQYS1lSFplZ2pLVjhvRVlTNHpaTmJKa2RUWGRmY3pzTmpIdV9BWk9GS2ZPYllQT3FGalhCamc?oc=5",
       "source": "스포츠동아",
       "summary": "데이터저널리즘 어워드, SBS·경향·오마이뉴스 등 7편 선정  스포츠동아",
-      "category": "스포츠 데이터",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "현대자동차, 12월 국산 자동차 기업 브랜드평판 빅데이터 1위…기아·KG모빌리티 순",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVkNRQUJYdHdBek9LRHNRRjV6SkJEZVhjRmpJY0ZrZnhpdV9jOElNM3psWk41ekJnN3RBV2RqX0U1amZMWFBNeTVZQXA0TWRxSlBtUVZJemRSanR1ZDByazZzVUc4bE80Zk83Y3FMQm11aldNWVdNZm9YdUc?oc=5",
-      "source": "빅데이터뉴스",
-      "summary": "현대자동차, 12월 국산 자동차 기업 브랜드평판 빅데이터 1위…기아·KG모빌리티 순  빅데이터뉴스",
       "category": "스포츠 데이터",
       "date": "2026-12-02"
     },
@@ -336,6 +448,22 @@
       "summary": "From the Digital Republic Act to AI UX… Korea and France present inclusive, sustainable esports solutions  스포츠경향",
       "category": "스포츠 데이터",
       "date": "2026-12-02"
+    },
+    {
+      "title": "서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbUx5cjNKRjBsaWJyNF96bjV6dWwtQVVHWVRtSUkyYzRISXB2QlV3UUtBSGJELU5yVGdGQVhtSTRRdEFSWUJSNF82UjZyc01tMGp5a0xhekp0R2vSAWBBVV95cUxOLUFYcWlEOVJobTRfVWdUT29tSjlhdkRFc1lSeWFBN01SU2JVeGdLc0VZMzZsWDZWTThfLTFDOFJxemNXdDFoeno4NHI5eXlJRDRwSk9Ea0F4aFpOQmFHUmc?oc=5",
+      "source": "연합뉴스",
+      "summary": "서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전  연합뉴스",
+      "category": "스포츠 VR/AR",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Nova, F1·MotoGP·라리가·NBA 중계권 연장…2027년 럭비 월드컵도 확보",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42UnNvY3VmSXBVclpCa3gxbmR3a1dPODV5bmNhTWdWaC1lNWg3MWp0WDh6SW9CcDhHVEtCMzhDRkJ0LW1UMVZIU25MWUZkcTg?oc=5",
+      "source": "懂球帝",
+      "summary": "Nova, F1·MotoGP·라리가·NBA 중계권 연장…2027년 럭비 월드컵도 확보  懂球帝",
+      "category": "스포츠 중계권",
+      "date": "2026-12-01"
     },
     {
       "title": "월드컵 중계권 판도, 미국은 스트리밍·한국은 보편적 시청권",
@@ -362,14 +490,6 @@
       "date": "2026-12-01"
     },
     {
-      "title": "Startup Policy Must Shift From Cash to Precision Incubation",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlI0MnVsdVJUSEJReXVJV0hkWUFuemgxZ3RhMTQwRGxxclJ0SnRhZHZxNVRJQVNDdjlleXNRM1pDX1I5UVpFbkhvU3pNR3lLZGR2SHAyZHhORUE4OGtzQzloQmxMcTJkSjJFWVpOQWJxNVh5M2w2TzV6Q0Vld01yZGFJdGVIT1I5ZFJNYjZhbnBWV3k5YnVkLXJrSHpqR0NYbHBj?oc=5",
-      "source": "Seoul Economic Daily",
-      "summary": "Startup Policy Must Shift From Cash to Precision Incubation  Seoul Economic Daily",
-      "category": "스포츠 스타트업",
-      "date": "2026-12-01"
-    },
-    {
       "title": "학교체육 디지털 전환 앞장선 에어패스, 스포츠산업대상 수상",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QYjdmOHJJYU1TdG10Y2JoaERIaE5vV3hqWHJhZ1U4MUFWdk5wbUVJMHBFY2NjSW1RT1RUQVZvMVR2U0w3XzhtM3FmWlV5c0VWRDh3X25ZVktGaFHSAWBBVV95cUxNSkdoZ3llRzZ4c05JSE9Ea01ZZzczS2VnS3dIVGRqZjRRa0htSmlvbWYwNmxMYXpQWms4UzVYMDhycGVmSDdZc2ZGVWdXMXJvNWxnTWxrYkVfREdPZUZEZ3k?oc=5",
       "source": "연합뉴스",
@@ -386,6 +506,14 @@
       "date": "2026-12-01"
     },
     {
+      "title": "'VR 스포츠실' 10년의 결실…에어패스, 제22회 대한민국 스포츠산업대상 대상",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aS0UzZlp4N0dkc3BpMjlteXBEeEFGZGNpQ3VyUkZUMllvRVgzYmV1bTVCdUhzbXBsazRXNWlkZU1oQ2J5?oc=5",
+      "source": "한국무예신문",
+      "summary": "'VR 스포츠실' 10년의 결실…에어패스, 제22회 대한민국 스포츠산업대상 대상  한국무예신문",
+      "category": "스포츠 기술",
+      "date": "2026-12-01"
+    },
+    {
       "title": "AI로 학교체육 바꾸고, 하이브리드 잔디로 세계시장 공략…에어패스·지에스티지 스포츠산업대상",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JaC1mUkNycUtWaU9pTm5vTU5hZF9iVDdHVDZYQUNDOEU0MmdpVkN5bHM4aGZtZ1NJWlFYLU55aGxaMzFJaDRhQ1BrclYyczd0RzFUWElITWpRQVNBaHfSAWNBVV95cUxNTHo1N0puclhpYThlcGU4RG0zQ3NyYWVibnVXeS1vdkVWak1GNm85bzBlbElBejZ0V3RSOWJQOFpEOWFDNGMwZjk0RXVNWktBMHBiNGxwSjl4NVBERjJ2ZVZCUU0?oc=5",
       "source": "스포츠경향",
@@ -394,10 +522,34 @@
       "date": "2026-12-01"
     },
     {
-      "title": "'VR 스포츠실' 10년의 결실…에어패스, 제22회 대한민국 스포츠산업대상 대상",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aS0UzZlp4N0dkc3BpMjlteXBEeEFGZGNpQ3VyUkZUMllvRVgzYmV1bTVCdUhzbXBsazRXNWlkZU1oQ2J5?oc=5",
-      "source": "한국무예신문",
-      "summary": "'VR 스포츠실' 10년의 결실…에어패스, 제22회 대한민국 스포츠산업대상 대상  한국무예신문",
+      "title": "어도비, 디즈니 공식 AI 혁신 파트너로…콘텐츠 제작 혁신",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04Q2xhZUlzbzBsNDFISkZIWVlIMnhfM05OQUZxSzhvSzNYd2RmSk1BdU1TdnFRZUtnU05PZGdSRG5LRXhQYzRHQndYd3pMaE1EUEE0dWJR?oc=5",
+      "source": "지디넷코리아",
+      "summary": "어도비, 디즈니 공식 AI 혁신 파트너로…콘텐츠 제작 혁신  지디넷코리아",
+      "category": "스포츠 기술",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "어도비, 월트디즈니와 전략적 협력…콘텐츠 특화 AI 개발 지원",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WLTFpdTA5R3VsMjEzb0JQdlF0VGp0UkRrRVFvSGx4ckF2RDlGbTA2cEFvbS02Rm4tMUQzR1lIRjN6V0pldFBwelhtYTFDZw?oc=5",
+      "source": "전자신문",
+      "summary": "어도비, 월트디즈니와 전략적 협력…콘텐츠 특화 AI 개발 지원  전자신문",
+      "category": "스포츠 기술",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "어도비·디즈니, AI 동맹 확대...자체 IP 학습한 생성형 AI 공동 개발",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1U1RiN2RQUzVVR1JVM3dFUTJRNnQwaHBibGNfaTlhS3ltdDRMeWVXWFFBWVl4WG01LTlDSUdDckJ5X2p4bXY3Tl9LM29oV1N4bkVZTUhEWVk3d0FPalRaRDZYbzhjeERpdWxz?oc=5",
+      "source": "더에이아이",
+      "summary": "어도비·디즈니, AI 동맹 확대...자체 IP 학습한 생성형 AI 공동 개발  더에이아이",
+      "category": "스포츠 기술",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "JD Solution CEO Wins Industrial Medal for Audio Tech Innovation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRE4tcG5LX2ZQS0pGeUxBU0tVSHJRbzFJZlpLdlVwS3p4ODYwVTlsUmNLN0R2VHRQNGF0a0pvcjZubFN2RlB6MEJ3NngxeFJTZVpEYXFHNC1mVmhENlN4R25BaUk3MC02Mk1LYS1GSWZxT1JVbkdTWXF6TUpNd0g4eUZVaHY3eHdFdmUwUUhnWHJPRXcyT1NLN2EzWQ?oc=5",
+      "source": "Seoul Economic Daily",
+      "summary": "JD Solution CEO Wins Industrial Medal for Audio Tech Innovation  Seoul Economic Daily",
       "category": "스포츠 기술",
       "date": "2026-12-01"
     },
@@ -407,6 +559,22 @@
       "source": "www.cn-insight.kr",
       "summary": "인재 부족 100만 명 넘어! 신직업 등장  www.cn-insight.kr",
       "category": "스포츠 데이터",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "한양대 ERICA 스포츠ICT융합 데이터비즈니스 연구팀, '생체 신호 연동형 냉각 의류 시스템' 특허 출원",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yNnpaclVUVV9Cb0lGdlNyaFZQT0ppQXp6bzdnZ1dGNlVOaWZYaVVoUURqWkFqR3BIUHl0R2hLandJczNway1wcUhWOHZzY0U?oc=5",
+      "source": "https://www.didimkorea.net/",
+      "summary": "한양대 ERICA 스포츠ICT융합 데이터비즈니스 연구팀, '생체 신호 연동형 냉각 의류 시스템' 특허 출원  https://www.didimkorea.net/",
+      "category": "스포츠 데이터",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "코스타트 ‘XR Agent Builder’, 서울경제진흥원 XR 기술개발 지원사업 완료",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRXRkcV92WTk1QUpwb3hPWTQ1cDRuSUdxa3VoOWVFVV9zXzY2YkUxTl80RFNjRmx0R2RHN1NyWGQ2czFPeDNNVDE1dUhKZ29aVXBv?oc=5",
+      "source": "패트론타임스",
+      "summary": "코스타트 ‘XR Agent Builder’, 서울경제진흥원 XR 기술개발 지원사업 완료  패트론타임스",
+      "category": "스포츠 VR/AR",
       "date": "2026-12-01"
     },
     {
@@ -514,11 +682,19 @@
       "date": "2026-11-29"
     },
     {
-      "title": "DICK’S Sporting Goods, IBM Confluent로 쇼핑 경험 향상",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rSEFSRDI1RnRSUGtGekZYdlc1Q25CUFAyZWZNV1lVdVJFQ3htM2p5djhEYkNUTDA3c0hDRnpZNF9FUzVKZUNxa014aTlaemM4ZGgtRi0yRFZacGZpS1BYejNRQm5YV1JXQzZZ?oc=5",
-      "source": "IBM",
-      "summary": "DICK’S Sporting Goods, IBM Confluent로 쇼핑 경험 향상  IBM",
-      "category": "스포츠 데이터",
+      "title": "용인특례시, 수지도서관 증강현실로 즐기는 전래동화 ‘빨간 부채 파란 부채’ 선보여",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bVNVYm56b21tUDhvOERTaW1GSkNmSlNYRDN3a2ZoVDdScHV1R0dxdTN0VDNyUHhpd3JJMDF3RjUzRjZwdG00OWxuQW9ySGJTclhMY25rYTJ5eV9ST0hB?oc=5",
+      "source": "경기헤드뉴스",
+      "summary": "용인특례시, 수지도서관 증강현실로 즐기는 전래동화 ‘빨간 부채 파란 부채’ 선보여  경기헤드뉴스",
+      "category": "스포츠 VR/AR",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "수지도서관, ‘빨간 부채 파란 부채’ AR 체험 도입",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTFRrYlBiVm8zbXQ5cjFlR1VuemtsVFJXMUlVZnJCT3d1QkRTbjlySzl4RlhlYU5EWW9fVWVRbk1PNEdEd1FwdzRORUhsclN2UkN2eGpwRnkxc2lyTjRGX3NhQ2kzMW9OVzlv?oc=5",
+      "source": "미디어모현",
+      "summary": "수지도서관, ‘빨간 부채 파란 부채’ AR 체험 도입  미디어모현",
+      "category": "스포츠 VR/AR",
       "date": "2026-11-29"
     }
   ]
